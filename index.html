@@ -1,0 +1,321 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>JOHN REY A. BANAAY (BSIT 1-1) — Portfolio</title>
+  <link rel="icon" type="image/jpeg" href="images/profile.jpg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="wrapper">
+    <!-- Top Navigation -->
+    <header class="topbar">
+      <a href="#" class="brand">
+        <img src="images/profile.jpg" alt="John Rey" class="nav-avatar">
+        <span>JOHN REY A. BANAAY (BSIT 1-1)</span>
+      </a>
+      <nav>
+        <a href="#work">Coursework</a>
+        <a href="#achievements">Achievements</a>
+        <a href="#education">Education</a>
+        <a href="#about">Profile</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </header>
+
+    <main>
+      <!-- Formal Hero / Executive Summary -->
+      <section class="intro">
+        <div class="intro-text">
+          <p class="eyebrow">BSIT 1-1 • CEBU TECHNOLOGICAL UNIVERSITY</p>
+          <h1>John Rey A. Banaay</h1>
+          <p class="lead">
+            First-year Bachelor of Science in Information Technology student focused on foundational software development, structured C programming, and clean web interfaces.
+          </p>
+          <div class="intro-links">
+            <a href="#work" class="primary-btn">Review Selected Work</a>
+            <a href="#contact" class="secondary-btn">Contact Information</a>
+          </div>
+        </div>
+
+        <div class="intro-photo">
+          <img src="images/profile.jpg" alt="John Rey A. Banaay">
+        </div>
+      </section>
+
+      <hr class="divider">
+
+      <!-- Selected Coursework & Projects -->
+      <section id="work" class="section">
+        <div class="section-header">
+          <h2>Selected Coursework & Projects</h2>
+          <span class="mono-note">ACADEMIC YEAR 2026</span>
+        </div>
+
+        <div class="project-list">
+          <article class="project-item">
+            <div class="project-meta">
+              <span class="project-num">PROJECT 01</span>
+              <span class="project-tech">C • CLI • System Design</span>
+            </div>
+            <div class="project-body">
+              <h3>ATM Console Simulation</h3>
+              <p>Developed a terminal-based banking application implementing PIN authentication, Philippine Peso currency formatting, switch-case transaction routing, and daily withdrawal limit validation.</p>
+            </div>
+          </article>
+
+          <article class="project-item">
+            <div class="project-meta">
+              <span class="project-num">PROJECT 02</span>
+              <span class="project-tech">C • State & Input Logic</span>
+            </div>
+            <div class="project-body">
+              <h3>Vending Machine Simulator</h3>
+              <p>Built an interactive console vending system featuring product selection menus, inventory and price mapping, cash input validation, and automated change calculation.</p>
+            </div>
+          </article>
+
+          <article class="project-item">
+            <div class="project-meta">
+              <span class="project-num">PROJECT 03</span>
+              <span class="project-tech">C • Conditional Logic</span>
+            </div>
+            <div class="project-body">
+              <h3>Parking Fee Calculator</h3>
+              <p>Created a C utility that computes parking charges based on vehicle classification, duration thresholds, and tiered hourly rate rules.</p>
+            </div>
+          </article>
+
+          <article class="project-item">
+            <div class="project-meta">
+              <span class="project-num">PROJECT 04</span>
+              <span class="project-tech">C • Sorting Algorithms</span>
+            </div>
+            <div class="project-body">
+              <h3>Array Bubble Sorter</h3>
+              <p>Engineered a command-line sorting utility that processes user-defined integer arrays, outputs unsorted states, and executes iterative Bubble Sort passes.</p>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <hr class="divider">
+
+      <!-- Achievements & Recognition -->
+      <section id="achievements" class="section">
+        <div class="section-header">
+          <h2>Honors & Extracurricular Achievements</h2>
+          <span class="mono-note">4× CHAMPION</span>
+        </div>
+
+        <p class="section-intro">
+          Although dancing was not an initial strength or primary hobby, dedicated practice and collaboration with peers enabled me to contribute to four consecutive championship titles across distinct performance disciplines in high school.
+        </p>
+
+        <div class="achievement-list">
+          <div class="achievement-row">
+            <span class="ach-year">Grade 12</span>
+            <div class="ach-info">
+              <span class="ach-title">Cheerdancing Competition</span>
+              <span class="ach-badge">Champion</span>
+            </div>
+            <button class="photo-thumb" onclick="openLightbox('images/cheerdance.jpg', 'Grade 12 — Cheerdancing Champion')">
+              <img src="images/cheerdance.jpg" alt="Grade 12 Cheerdancing Champion">
+              <span>Document ↗</span>
+            </button>
+          </div>
+
+          <div class="achievement-row">
+            <span class="ach-year">Grade 11</span>
+            <div class="ach-info">
+              <span class="ach-title">Dance Palabas</span>
+              <span class="ach-badge">Champion</span>
+            </div>
+            <button class="photo-thumb" onclick="openLightbox('images/dance-palabas.jpg', 'Grade 11 — Dance Palabas Champion')">
+              <img src="images/dance-palabas.jpg" alt="Grade 11 Dance Palabas Champion">
+              <span>Document ↗</span>
+            </button>
+          </div>
+
+          <div class="achievement-row">
+            <span class="ach-year">Grade 10</span>
+            <div class="ach-info">
+              <span class="ach-title">Hip-Hop Dance Competition</span>
+              <span class="ach-badge">Champion</span>
+            </div>
+            <button class="photo-thumb" onclick="openLightbox('images/hiphop.jpg', 'Grade 10 — Hip-Hop Dance Champion')">
+              <img src="images/hiphop.jpg" alt="Grade 10 Hip-Hop Dance Champion">
+              <span>Document ↗</span>
+            </button>
+          </div>
+
+          <div class="achievement-row">
+            <span class="ach-year">Grade 9</span>
+            <div class="ach-info">
+              <span class="ach-title">Festival Dance Competition</span>
+              <span class="ach-badge">Champion</span>
+            </div>
+            <button class="photo-thumb" onclick="openLightbox('images/festival-dance.jpg', 'Grade 9 — Festival Dance Champion')">
+              <img src="images/festival-dance.jpg" alt="Grade 9 Festival Dance Champion">
+              <span>Document ↗</span>
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <hr class="divider">
+
+      <!-- Education Section with School Logos -->
+      <section id="education" class="section">
+        <div class="section-header">
+          <h2>Education</h2>
+          <span class="mono-note">ACADEMIC BACKGROUND</span>
+        </div>
+
+        <div class="education-list">
+          <div class="education-row">
+            <span class="edu-level">TERTIARY • PRESENT</span>
+            <div class="edu-main">
+              <img src="images/ctu-logo.png" alt="CTU Logo" class="school-logo">
+              <div class="edu-details">
+                <h3>Cebu Technological University – Consolacion Campus</h3>
+                <p>Bachelor of Science in Information Technology (BSIT 1-1)</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="education-row">
+            <span class="edu-level">SENIOR HIGH SCHOOL</span>
+            <div class="edu-main">
+              <img src="images/sjsm-logo.png" alt="St. Joseph's School of Mactan Logo" class="school-logo">
+              <div class="edu-details">
+                <h3>St. Joseph's School of Mactan Inc.</h3>
+              </div>
+            </div>
+          </div>
+
+          <div class="education-row">
+            <span class="edu-level">JUNIOR HIGH SCHOOL</span>
+            <div class="edu-main">
+              <img src="images/mnhs-logo.png" alt="Mactan National High School Logo" class="school-logo">
+              <div class="edu-details">
+                <h3>Mactan National High School</h3>
+              </div>
+            </div>
+          </div>
+
+          <div class="education-row">
+            <span class="edu-level">ELEMENTARY</span>
+            <div class="edu-main">
+              <img src="images/ibo-logo.png" alt="Ibo Elementary School Logo" class="school-logo">
+              <div class="edu-details">
+                <h3>Ibo Elementary School</h3>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <hr class="divider">
+
+      <!-- Personal Profile & Technical Competencies -->
+      <section id="about" class="section about-grid">
+        <div>
+          <h2>Personal Profile</h2>
+          <p class="body-text">
+            I am an 18-year-old first-year Information Technology student at Cebu Technological University – Consolacion Campus. I value structured problem-solving, reliable teamwork, and continuous improvement. Outside of academics, I maintain an active routine through running, strategic gaming, and cinema.
+          </p>
+        </div>
+
+        <div class="tools-box">
+          <h3>Technical Competencies & Interests</h3>
+          <ul>
+            <li><span>Programming:</span> C, HTML5, CSS3, JavaScript</li>
+            <li><span>Software & Design:</span> VS Code, Dreamweaver, Canva</li>
+            <li><span>Personal Interests:</span> Distance Running, Gaming, Film</li>
+          </ul>
+        </div>
+      </section>
+    </main>
+
+    <!-- Formal Contact & Social Directory Footer -->
+    <footer id="contact">
+      <div class="section-header">
+        <h2>Contact & Accounts</h2>
+        <span class="mono-note">DIRECT CHANNELS</span>
+      </div>
+
+      <div class="contact-grid">
+        <div class="contact-item">
+          <span class="contact-label">GMAIL</span>
+          <a href="mailto:banaayjohnrey@gmail.com" class="contact-value">banaayjohnrey@gmail.com ↗</a>
+        </div>
+
+        <div class="contact-item">
+          <span class="contact-label">PHONE</span>
+          <a href="tel:+639956725011" class="contact-value">09956725011</a>
+        </div>
+
+        <div class="contact-item">
+          <span class="contact-label">LOCATION</span>
+          <span class="contact-text">Mactan, Lapu-Lapu City, Cebu</span>
+        </div>
+
+        <div class="contact-item">
+          <span class="contact-label">SOCIAL ACCOUNTS</span>
+          <div class="social-links">
+            <a href="https://facebook.com/john.banaay" target="_blank" rel="noopener noreferrer">john.banaay ↗</a>
+            <a href="https://instagram.com/janritismo" target="_blank" rel="noopener noreferrer">janritismo ↗</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>© 2026 John Rey A. Banaay. All rights reserved.</span>
+        <span id="clock" class="mono-note"></span>
+      </div>
+    </footer>
+  </div>
+
+  <!-- Lightbox Modal for Viewing Certificates/Photos -->
+  <div id="lightbox" class="lightbox" onclick="closeLightbox()">
+    <div class="lightbox-content" onclick="event.stopPropagation()">
+      <button class="lightbox-close" onclick="closeLightbox()">✕ Close</button>
+      <img id="lightbox-img" src="" alt="Achievement documentation">
+      <p id="lightbox-caption"></p>
+    </div>
+  </div>
+
+  <script>
+    // Local Clock
+    function updateClock() {
+      const now = new Date();
+      document.getElementById('clock').textContent =
+        'CEBU, PH • ' + now.toLocaleTimeString([], { hour: '2-digit', minute: '2-digit' });
+    }
+    updateClock();
+    setInterval(updateClock, 1000);
+
+    // Lightbox Functions
+    function openLightbox(imageSrc, captionText) {
+      document.getElementById('lightbox-img').src = imageSrc;
+      document.getElementById('lightbox-caption').textContent = captionText;
+      document.getElementById('lightbox').classList.add('open');
+    }
+
+    function closeLightbox() {
+      document.getElementById('lightbox').classList.remove('open');
+    }
+
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape') closeLightbox();
+    });
+  </script>
+
+</body>
+</html>
